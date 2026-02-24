@@ -11,7 +11,8 @@ body {
     font-weight: 400;
     font-size: 1em;
     background: #fff;
-    color: #151515
+    color: #151515;
+    min-height: 100vh;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -28,11 +29,19 @@ a {
     color: #ff8800;
 }
 
+a:hover {
+    color: #666666;
+}
+
 /********** STYLE HEADER *********/
 header {
     padding: 1rem;
     text-align: center;
     box-shadow: 0 2px 4px 0 rgba(0, 0, 0, .2);
+}
+
+.logo {
+    max-height: 80px;
 }
 
 /********** STYLE NAVIGATION *********/
@@ -73,13 +82,16 @@ main {
 .produits {
     list-style-type: none;
     padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
 }
 
 .produits li {
     padding: 2% 1rem;
     transition: all 0.2s ease-in-out;
-    display: inline-block;
-    width: calc(99%/2);
+    flex-basis: calc((100% - 20px)/2);
 }
 
 .produits li:hover {
@@ -90,6 +102,7 @@ main {
     text-align: center;
     margin: 0;
     padding: 1.5rem .75rem;
+    border: #151515 solid 2px
 }
 
 .produits figcaption {
@@ -101,10 +114,7 @@ main {
     text-align: center;
     margin: .5em 0 0;
     line-height: 1.1;
-}
-
-a:hover {
-    color: #666666;
+    color: #ff8800;
 }
 
 p {
@@ -113,24 +123,7 @@ p {
     max-width: 800px;
 }
 
-header .logo {
-    height: 80px;
-}
-
-.produits h2 {
-    color: #ff8800;
-}
-
-.produits figure {
-    margin: 0;
-    padding: 0;
-    border: #151515 solid 2px
-}
-
-.produits li:last-child {
-    display: flex;
-    justify-content: center;
-}
+/********** STYLE FOOTER *********/
 
 footer {
     background-color: #151515;
@@ -138,4 +131,8 @@ footer {
     padding: 20px 40px;
     color: #ffffff;
     text-align: center;
+    text-transform: uppercase;
+    font-style: italic;
+    position: sticky;
+    top: 100%;
 }
